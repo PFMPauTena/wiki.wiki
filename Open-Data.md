@@ -60,6 +60,8 @@
 ## Predicció meteorològica del Barcelonès
 - url: https://opendata-ajuntament.barcelona.cat/data/ca/dataset/prediccio-meteorologica-del-barcelones
 
+## Indicadors de mesura de l'impacte de la COVID-19 a la ciutat de Barcelona 
+- url: https://opendata-ajuntament.barcelona.cat/data/ca/dataset/indicadors-covid19-bcn
 
 # Madrid
 
