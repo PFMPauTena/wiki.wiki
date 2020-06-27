@@ -4,9 +4,11 @@
 - url: https://opendata-ajuntament.barcelona.cat/data/ca/dataset/siu-area-blava
 
 ## Ús del servei Bicing de la ciutat de Barcelona
+
+### Antic Bicing
 - url: https://opendata-ajuntament.barcelona.cat/data/ca/dataset/us-del-servei-bicing
 
-## Estat de les estacions del nou Bicing de la ciutat de Barcelona
+### Nou Bicing
 - url: https://opendata-ajuntament.barcelona.cat/data/ca/dataset/estat-estacions-bicing
 
 ## Estacions de Bicing de la ciutat de Barcelona (Mecàniques i elèctriques)
