@@ -6,6 +6,9 @@
 ## Ús del servei Bicing de la ciutat de Barcelona
 - url: https://opendata-ajuntament.barcelona.cat/data/ca/dataset/us-del-servei-bicing
 
+## Estat de les estacions del nou Bicing de la ciutat de Barcelona
+- url: https://opendata-ajuntament.barcelona.cat/data/ca/dataset/estat-estacions-bicing
+
 ## Estacions de Bicing de la ciutat de Barcelona (Mecàniques i elèctriques)
 - url: https://opendata-ajuntament.barcelona.cat/data/ca/dataset/bicing
 
