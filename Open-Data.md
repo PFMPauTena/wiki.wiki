@@ -8,11 +8,15 @@
 ### Antic Bicing
 - url: https://opendata-ajuntament.barcelona.cat/data/ca/dataset/us-del-servei-bicing
 
+#### Estacions de Bicing de la ciutat de Barcelona (Mecàniques i elèctriques)
+- url: https://opendata-ajuntament.barcelona.cat/data/ca/dataset/bicing
+
 ### Nou Bicing
 - url: https://opendata-ajuntament.barcelona.cat/data/ca/dataset/estat-estacions-bicing
 
-## Estacions de Bicing de la ciutat de Barcelona (Mecàniques i elèctriques)
-- url: https://opendata-ajuntament.barcelona.cat/data/ca/dataset/bicing
+#### Informació de les estacions del nou Bicing de la ciutat de Barcelona
+- url: https://opendata-ajuntament.barcelona.cat/data/ca/dataset/informacio-estacions-bicing
+
 
 ## Informació sobre l'estat del trànsit als trams de la ciutat de Barcelona
 - url: https://opendata-ajuntament.barcelona.cat/data/ca/dataset/trams
