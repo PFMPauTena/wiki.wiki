@@ -1,4 +1,5 @@
 - Does owning a car hurt your health?: https://www.theglobeandmail.com/life/health-and-fitness/article-does-owning-a-car-hurt-your-health/
+  - Is mode of transport to work associated with mortality in the working-age population?: https://academic.oup.com/ije/advance-article-abstract/doi/10.1093/ije/dyz257/5701524?redirectedFrom=fulltext
 - Analysis: Coronavirus has temporarily reduced China’s CO2 emissions by a quarter: https://www.carbonbrief.org/analysis-coronavirus-has-temporarily-reduced-chinas-co2-emissions-by-a-quarter
 - La gran migración diaria: https://www.elconfidencial.com/economia/2020-02-16/gran-migracion-diaria-trabajadores-provincias-epa_2453516/
 - A New Study Reveals Why Working From Home Makes Employees More Productive: https://www.inc.com/marcel-schwantes/new-study-reveals-why-working-from-home-makes-workers-more-productive.html
